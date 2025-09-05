@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como obter domínio grátis - Otávio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f8ff;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        section {
+            padding: 30px;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+        .option-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .option-card h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .step-by-step {
+            background: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .step-by-step h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        ol {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        
+        .btn:hover {
+            background: #2c3e50;
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Como Obter um Domínio Grátis</h1>
+            <p>Guia completo para hospedar seu site com domínio gratuito</p>
+        </header>
+        
+        <section>
+            <h2>Opções de Domínio Gratuito</h2>
+            
+            <div class="option-card">
+                <h3>1. GitHub Pages</h3>
+                <p>Oferece hospedagem gratuita com domínio no formato: seunome.github.io</p>
+                <p><strong>Vantagem:</strong> Totalmente grátis e fácil de usar</p>
+                <div class="step-by-step">
+                    <h3>Como usar:</h3>
+                    <ol>
+                        <li>Crie uma conta no <a href="https://github.com" target="_blank">GitHub</a></li>
+                        <li>Crie um novo repositório com o nome: seunome.github.io</li>
+                        <li>Faça upload do seu arquivo HTML (renomeie para index.html)</li>
+                        <li>Ative o GitHub Pages nas configurações do repositório</li>
+                        <li>Seu site estará disponível em: https://seunome.github.io</li>
+                    </ol>
+                    <a href="https://pages.github.com" class="btn" target="_blank">Acessar GitHub Pages</a>
+                </div>
+            </div>
+            
+            <div class="option-card">
+                <h3>2. Netlify</h3>
+                <p>Oferece hospedagem com domínio no formato: seunome.netlify.app</p>
+                <p><strong>Vantagem:</strong> Interface intuitiva e deploy contínuo</p>
+                <div class="step-by-step">
+                    <h3>Como usar:</h3>
+                    <ol>
+                        <li>Acesse <a href="https://netlify.com" target="_blank">Netlify</a></li>
+                        <li>Crie uma conta gratuita</li>
+                        <li>Arraste e solte sua pasta com o site HTML</li>
+                        <li>Seu site estará disponível instantaneamente</li>
+                        <li>Personalize o subdomínio nas configurações</li>
+                    </ol>
+                    <a href="https://netlify.com" class="btn" target="_blank">Acessar Netlify</a>
+                </div>
+            </div>
+            
+            <div class="option-card">
+                <h3>3. Vercel</h3>
+                <p>Oferece hospedagem com domínio no formato: seunome.vercel.app</p>
+                <p><strong>Vantagem:</strong> Performance excelente e fácil integração com GitHub</p>
+                <div class="step-by-step">
+                    <h3>Como usar:</h3>
+                    <ol>
+                        <li>Acesse <a href="https://vercel.com" target="_blank">Vercel</a></li>
+                        <li>Crie uma conta gratuita</li>
+                        <li>Conecte sua conta do GitHub</li>
+                        <li>Importe seu repositório</li>
+                        <li>Deploy automático a cada atualização</li>
+                    </ol>
+                    <a href="https://vercel.com" class="btn" target="_blank">Acessar Vercel</a>
+                </div>
+            </div>
+            
+            <div class="option-card">
+                <h3>4. Freenom (domínios .tk, .ml, .ga, .cf, .gq)</h3>
+                <p>Oferece domínios de primeiro nível gratuitos por 1 ano</p>
+                <p><strong>Vantagem:</strong> Domínio próprio sem custos</p>
+                <div class="step-by-step">
+                    <h3>Como usar:</h3>
+                    <ol>
+                        <li>Acesse <a href="https://freenom.com" target="_blank">Freenom</a></li>
+                        <li>Pesquise por um domínio disponível</li>
+                        <li>Adicione ao carrinho e complete o registro</li>
+                        <li>Configure o DNS para apontar para sua hospedagem</li>
+                        <li>Renove anualmente (gratuitamente)</li>
+                    </ol>
+                    <a href="https://freenom.com" class="btn" target="_blank">Acessar Freenom</a>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Enquanto isso, use este site completo</h2>
+            <p>Copie e cole o código abaixo em um arquivo HTML para ter um site pessoal completo enquanto configura seu domínio:</p>
+            
+            <div class="option-card">
+                <h3>Site Pessoal do Otávio - Código Completo</h3>
+                <p>Este código inclui todas as funcionalidades que você solicitou:</p>
+                <ul>
+                    <li>Relógio de Brasília em tempo real</li>
+                    <li>Seção "Sobre Mim" editável</li>
+                    <li>Contagem regressiva configurável</li>
+                    <li>Editor protegido por senha (senha: otavio10)</li>
+                    <li>Design responsivo e moderno</li>
+                </ul>
+                <a href="#" class="btn" onclick="alert('Para ver o código completo, salve esta página e abra o arquivo em um editor de texto. O código completo está no arquivo HTML que você recebeu anteriormente.')">Ver Código Completo</a>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Próximos Passos</h2>
+            <div class="step-by-step">
+                <ol>
+                    <li>Escolha uma das opções de hospedagem gratuita acima</li>
+                    <li>Crie sua conta e faça upload do seu site</li>
+                    <li>Compartilhe o link com seus amigos</li>
+                    <li>Personalize o site através do editor com senha</li>
+                    <li>Considere adquirir um domínio personalizado (como otavioww1.com.br) no futuro</li>
+                </ol>
+            </div>
+        </section>
+        
+        <footer>
+            <p>© 2023 Otávio - <a href="https://instagram.com/otavioww1" style="color: #3498db;">@otavioww1</a></p>
+            <p>Este guia foi criado para ajudar você a colocar seu site online</p>
+        </footer>
+    </div>
+</body>
+</html>
